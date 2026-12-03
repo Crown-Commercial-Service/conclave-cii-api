@@ -23,9 +23,10 @@ gem 'bootsnap', '>= 1.18.4', require: false
 gem 'activerecord-postgis-adapter', '>= 10.0.0'
 gem 'pg'
 gem 'jwt', '>= 3.2.0'
-gem 'faraday', '~> 2.0'
-gem 'faraday-http-cache', '>= 2.6.0'
-gem 'graphlient', '~> 0.7.0'
+gem 'faraday', '~> 1.10.6'
+gem 'faraday_middleware', '~> 1.2.0'
+gem 'faraday-http-cache', '~> 2.4'
+gem 'graphlient', '~> 0.5.0'
 # Redis gems
 gem 'redis'
 gem 'redis-namespace'
