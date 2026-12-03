@@ -18,7 +18,7 @@ RSpec.describe Api::V1::RegisteredOrganisationsSchemesController do
               'Accept-Encoding' => 'gzip;q=1.0,deflate;q=0.6,identity;q=0.3',
               'Authorization' => "Bearer #{jwt_token}",
               'Content-Type' => 'application/x-www-form-urlencoded',
-              'User-Agent' => 'Faraday v1.10.3'
+              'User-Agent' => 'Faraday v1.10.6'
             }
           )
           .to_return(status: 200, body: 'true', headers: {})
