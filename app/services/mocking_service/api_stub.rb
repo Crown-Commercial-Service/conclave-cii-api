@@ -25,7 +25,7 @@ module MockingService
       {
         'Accept' => '*/*',
         'Accept-Encoding' => 'gzip;q=1.0,deflate;q=0.6,identity;q=0.3',
-        'User-Agent' => 'Faraday v1.10.3'
+        'User-Agent' => 'Faraday v1.10.6'
       }
     end
 
@@ -35,7 +35,7 @@ module MockingService
         'Accept-Encoding' => 'gzip;q=1.0,deflate;q=0.6,identity;q=0.3',
         'Authorization' => 'Basic bndmaWViZmlid2VpYmZ1ZXdiZmJ1ZXdiZnVld3U6d2RvaWVvaWVmZW93aWZvZXdvZmppb2Vyd2Y=',
         'Content-Type' => 'application/json',
-        'User-Agent' => 'Faraday v1.10.3'
+        'User-Agent' => 'Faraday v1.10.6'
       }
     end
 

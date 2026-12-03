@@ -78,7 +78,7 @@ RSpec.describe Api::V1::ManageOrganisationsController do
               'Accept-Encoding' => 'gzip;q=1.0,deflate;q=0.6,identity;q=0.3',
               'Authorization' => "Bearer #{jwt_token}",
               'Content-Type' => 'application/x-www-form-urlencoded',
-              'User-Agent' => 'Faraday v1.10.3'
+              'User-Agent' => 'Faraday v1.10.6'
             }
           )
           .to_return(status: 200, body: 'true', headers: {})
@@ -87,7 +87,7 @@ RSpec.describe Api::V1::ManageOrganisationsController do
             headers: {
               'Accept' => '*/*',
               'Accept-Encoding' => 'gzip;q=1.0,deflate;q=0.6,identity;q=0.3',
-              'User-Agent' => 'Faraday v1.10.3'
+              'User-Agent' => 'Faraday v1.10.6'
             }
           )
           .to_return(status: 200, body: response_body.to_json, headers: {})
